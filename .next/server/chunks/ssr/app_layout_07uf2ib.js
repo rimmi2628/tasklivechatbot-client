@@ -1,0 +1,3 @@
+module.exports=[62925,a=>{"use strict";var b=a.i(7997);a.s(["default",0,function({children:a}){return(0,b.jsx)("html",{lang:"en",suppressHydrationWarning:!0,children:(0,b.jsx)("body",{children:a})})},"metadata",0,{title:"AI Live Chat",description:"Real-time chat with Gemini-powered replies and summaries"},"viewport",0,{width:"device-width",initialScale:1,themeColor:"#0b0d12"}])},19325,a=>{a.n(a.i(62925))}];
+
+//# sourceMappingURL=app_layout_07uf2ib.js.map

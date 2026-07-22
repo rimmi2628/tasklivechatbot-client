@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# environment - never commit real keys
+.env
+.env.local
+.env*.local
+
+# next.js
+client/.next/
+client/out/
+client/next-env.d.ts
+
+# logs
+*.log
+npm-debug.log*
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
